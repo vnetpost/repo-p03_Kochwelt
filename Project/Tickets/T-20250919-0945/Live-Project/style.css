@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    position: relative;
+}
+
+body {
+    font-family: raleway;
+    font-weight: 400;
+
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* flex: 1; */
+}
+
+.content-gw {
+    /* border: 1px solid red; */
+    width: 100%;
+    max-width: 1440px;
+    padding: 0 160px;
+    /* box-shadow: 0 12px 2px -1px rgba(113, 113, 119, 0.2); */
+
+    /* @media (max-width:1280px) and (min-width: 768px) {
+        width: 100%;
+        max-width: 1280px;
+        padding: 0 24px;
+    } */
+
+    /* @media (max-width:767px) and (min-width: 320px) {
+        width: 100%;
+        max-width: 767px;
+        padding: 0 16px;
+    } */
+
+    /* @media (max-width:319px) and (min-width: 100px) {
+        width: 100%;
+        max-width: 419px;
+        padding: 0 12px;
+    } */
+}
+
+#header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    .content-width {
+        width: 100%;
+        max-width: 1440px;
+        padding: 0 160px;
+        border-bottom: 2px solid rgba(128, 128, 128, 0.256);
+        box-shadow: 0 7px 7px -5px rgba(113, 113, 119, 0.2);
+    }
+
+    .content {
+        /* border: 1px solid red; */
+        display: flex;
+        justify-content: space-between;
+
+        #logo {
+            height: 100px;
+
+        }
+
+        #navBar {
+            display: flex;
+            align-items: flex-end;
+            padding-bottom: 10px;
+
+            ul {
+                list-style-type: none;
+                display: flex;
+                gap: 30px;
+
+            }
+
+            .navLinks {
+                color: black;
+                font-weight: 500;
+
+                &:hover {
+                    color: green;
+                    text-decoration: underline;
+                    text-decoration-thickness: 3px;
+                    text-underline-offset: 12px;
+                }
+            }
+        }
+    }
+}
+
+main {
+    #sec_day_recipe {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        padding: 70px 0;
+
+        /* .content-global-width {} */
+        .content {
+            width: 100%;
+            display: flex;
+            gap: 50px;
+
+            img {
+                width: 400px;
+                border-radius: 10px;
+            }
+
+            #day_recipe_info_box {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 100px;
+
+                #day_recipe_infos {
+                    h2 {
+                        padding-bottom: 20px;
+                    }
+
+                    p {}
+                }
+
+                a {
+                    background: green;
+                    color: white;
+                    font-size: 16px;
+                    font-weight: 400;
+                    padding: 10px 50px;
+                }
+            }
+        }
+    }
+
+    #sec_recipes {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+        .content-width {
+            background: lightgray;
+            width: 100%;
+            max-width: 1440px;
+            padding: 0 160px;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            padding-top: 50px;
+            padding-bottom: 100px;
+
+            #recipes_title {}
+
+            #recipes_boxes {
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+
+                .recipes_box {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    gap: 10px;
+                    color: black;
+                    font-weight: 500;
+
+                    img {
+                        width: 240px;
+                        height: 240px;
+                        object-fit: cover;
+                        border-radius: 10px;
+                    }
+
+                    &:hover {
+                        color: green;
+                        filter: drop-shadow(0px 0px 10px green);
+                    }
+                }
+            }
+        }
+    }
+
+    #sec_tipp {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+        /* .content-global-width {} */
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            padding-top: 50px;
+            padding-bottom: 100px;
+
+            #tipp_title {}
+
+            #tipp_infos {
+                display: flex;
+                gap: 50px;
+
+                p {
+                    padding-top: 20px;
+                }
+
+                img {
+                    width: 250px;
+                    height: 250px;
+                    object-fit: cover;
+                    border-radius: 10px;
+                }
+            }
+        }
+    }
+}
+
+footer {
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 30dvh;
+    display: flex;
+    justify-content: center;
+
+    .content-width {
+        /* border: 1px solid red; */
+        background: #242121;
+        width: 100%;
+        /* height: 500px; */
+        max-width: 1440px;
+        padding: 0 160px;
+    }
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 50px;
+
+        a {
+            color: whitesmoke;
+
+            &:hover {
+                color: blue;
+            }
+        }
+    }
+
+}

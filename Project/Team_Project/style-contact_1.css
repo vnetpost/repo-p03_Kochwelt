@@ -1,0 +1,421 @@
+* {
+    padding: 0;
+    margin: 0;
+    position: relative;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Raleway", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    min-height: 100dvh;
+}
+
+header {
+    height: 120px;
+    padding-inline: clamp(16px, 10%, 160px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 5px rgb(233, 233, 233);
+
+    img {
+        height: 76px;
+
+        &:hover {
+            filter: drop-shadow(5px 5px 5px rgb(0, 0, 0));
+        }
+    }
+
+    #logo-small-header {
+        display: none;
+    }
+
+    nav {
+        height: 100%;
+    }
+
+    ul {
+        height: 100%;
+        display: flex;
+        align-items: flex-end;
+        gap: 20px;
+        list-style: none;
+        padding-bottom: 12px;
+
+        img {
+            display: none;
+            user-select: text;
+
+            &:hover {
+                filter: drop-shadow(5px 5px px rgb(0, 0, 0));
+            }
+        }
+    }
+
+    a {
+        color: rgb(50, 50, 50);
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    a:hover {
+        color: rgb(0, 128, 0);
+        /* text-decoration: underline;
+        text-decoration-color: rgba(0, 128, 0, 0.2);
+        text-decoration-thickness: 7px;
+        text-underline-offset: 10px; */
+    }
+
+    #menu-list {
+        display: none;
+        z-index: 999;
+        position: absolute;
+        right: 1%;
+        height: fit-content;
+        width: 200px;
+        text-align: end;
+
+        a {
+            padding: 10px;
+            box-shadow: 5px 5px 7px rgba(0, 0, 0, 0.3);
+            border-radius: 10px 0 10px 10px;
+            background-color: rgb(233, 233, 233);
+
+            &:hover {
+                background-color: rgb(170, 170, 170);
+            }
+        }
+    }
+
+    #on-page {
+        /* color: rgb(0,128,0); */
+        text-decoration: underline;
+        text-decoration-color: rgb(0, 128, 0);
+        text-decoration-thickness: 7px;
+        text-underline-offset: 10px;
+    }
+}
+
+.contact {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 16px;
+
+    .contact-us {
+        width: 480px;
+        height: 500px;
+        background-color: #dbdbdb;
+        border-radius: 8px;
+        padding: 16px;
+
+        p {
+            margin-top: 24px;
+        }
+
+        input {
+            width: 100%;
+            height: 30px;
+            border-color: #dbdbdb;
+            border-width: 0px;
+            border-radius: 4px;
+        }
+
+        #your-message {
+            height: 200px;
+        }
+
+        .button {
+            display: flex;
+            justify-content: center;
+            margin-top: 24px;
+
+            .button-send {
+                width: 144px;
+                background-color: #007f00;
+                padding: 5px 32px 5px 32px;
+                color: white;
+                border-width: 0;
+                border-radius: 4px;
+            }
+
+            .button-send:hover {
+                cursor: pointer;
+                background-color: #249e53;
+            }
+        }
+    }
+}
+
+footer {
+    background-color: rgb(64, 59, 59);
+    height: 160px;
+    padding-inline: clamp(16px, 10%, 160px);
+    padding-block: 20px;
+
+
+    h4 {
+        font-size: 16px;
+    }
+
+    h5 {
+        font-size: 28px;
+        font-weight: 800;
+    }
+
+    #footerlinks {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    #logo-footer {
+        filter: invert(100%);
+        height: 80px;
+
+        &:hover {
+            filter: drop-shadow(5px 5px 5px rgb(255, 255, 255));
+        }
+    }
+
+    #logo-small-footer {
+        display: none;
+    }
+
+    #legals {
+        color: white;
+        font-size: 16px;
+        display: flex;
+        gap: 10px;
+
+        a {
+            color: white;
+
+            &:hover {
+                color: rgb(0, 126, 0);
+                /* text-shadow: 0px 0px 4px rgb(255, 255, 255); */
+            }
+        }
+    }
+
+    #socials {
+        display: flex;
+        gap: 20px;
+
+        a {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            border-radius: 5px;
+            color: white;
+
+            &:hover {
+                text-shadow: 5px 5px 5px rgb(0, 0, 0);
+            }
+        }
+
+        img {
+            height: 40px;
+            margin-right: 10px;
+        }
+
+        #facebook {
+            background-color: rgb(8, 102, 255);
+
+            &:hover {
+                filter: drop-shadow(0 0 15px rgb(8, 102, 255));
+            }
+
+            img {
+                filter: brightness(100);
+            }
+        }
+
+        #instagram {
+            background-image: linear-gradient(to right,
+                    rgb(67, 85, 217) 0%,
+                    rgb(244, 38, 130) 50%,
+                    rgb(255, 146, 73) 100%);
+
+            &:hover {
+                filter: drop-shadow(0 0 15px rgb(244, 38, 130));
+            }
+        }
+
+        #twitter {
+            background-color: rgb(94, 169, 221);
+
+            &:hover {
+                filter: drop-shadow(0 0 15px rgb(94, 169, 221));
+            }
+        }
+    }
+}
+
+/* #region @media header*/
+
+@media (max-width: 1100px) {
+    header {
+        img {
+            display: none;
+        }
+
+        #logo-small-header {
+            display: flex;
+            height: 50px;
+        }
+    }
+}
+
+@media (max-width: 720px) {
+    header #impressum {
+        display: none;
+    }
+}
+
+@media (max-width: 640px) {
+    header {
+        li {
+            a {
+                display: none;
+            }
+
+
+            ul a {
+                display: block;
+            }
+
+            #start-menu {
+                display: block;
+            }
+
+            #rezept-menu {
+                display: block;
+            }
+
+            #kontakt-menu {
+                display: block;
+            }
+        }
+
+        li img {
+            display: flex;
+            height: 34px;
+            padding: 10px 0 0 20px;
+        }
+
+        ul li:hover #menu-list {
+            display: block;
+        }
+
+        ul {
+            align-items: center;
+            padding: 0;
+        }
+    }
+}
+
+/* #endregion */
+
+/* #region @media footer */
+@media (max-width: 1430px) {
+    footer {
+        h4 {
+            font-size: 12px;
+        }
+
+        h5 {
+            font-size: 22px;
+            font-weight: 800;
+        }
+    }
+}
+
+@media (max-width: 1100px) {
+    footer {
+
+        h4 {
+            display: none;
+        }
+
+        h5 {
+            display: none;
+        }
+
+        #socials {
+            gap: 10px;
+
+            a {
+                border-radius: 50%;
+                height: 50px;
+                width: 50px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            #facebook {
+                background: none;
+                padding: 0;
+
+                img {
+                    filter: none;
+                    height: 50px;
+                    object-position: center;
+                }
+            }
+
+            img {
+                margin: 0;
+                height: 30px;
+            }
+        }
+    }
+}
+
+@media (max-width: 720px) {
+    footer {
+        height: 120px;
+
+        #logo-footer {
+            display: none;
+        }
+
+        #logo-small-footer {
+            display: block;
+            filter: invert(100%);
+            height: 40px;
+
+            &:hover {
+                filter: drop-shadow(5px 5px 5px rgb(255, 255, 255));
+            }
+        }
+
+        #legals {
+            margin-top: 20px;
+            justify-content: flex-end;
+        }
+
+        #socials {
+            a {
+                height: 40px;
+                width: 40px;
+            }
+
+            #facebook img {
+                height: 40px;
+            }
+
+            img {
+                height: 25px;
+            }
+        }
+    }
+}
+
+/* #endregion */

@@ -1,0 +1,520 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    position: relative;
+}
+
+body {
+    font-family: raleway;
+    font-weight: 400;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    /* flex: 1; */
+}
+
+.pre_content {
+    /* border: 1px solid red; */
+    width: 100%;
+    max-width: 1440px;
+    padding: 0 160px;
+
+    @media (max-width:1280px) {
+        width: 100%;
+        max-width: 1280px;
+        padding: 0 64px;
+    }
+
+    @media (max-width:768px) {
+        width: 100%;
+        max-width: 768px;
+        padding: 0 32px;
+    }
+
+    @media (max-width:320px) {
+        width: 100%;
+        max-width: 320px;
+        padding: 0 16px;
+    }
+}
+
+#header {
+    display: flex;
+    justify-content: center;
+
+    .pre_content {
+        margin-top: 10px;
+        /* border-top: 1px solid black; */
+        box-shadow: 0 7px 7px -5px #d2d2d2;
+    }
+
+    .content {
+        height: 112px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        /* #logo {
+            height: 70px;
+
+            &:hover {
+                opacity: 0.7;
+            }
+        } */
+
+        #kochwelt_logo_img_header {
+            background-image: url(../../images/logo.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            /* filter: invert(1); */
+            height: 70px;
+            width: 220px;
+
+            @media (max-width:767px) {
+                background-image: url(../../images/logo_small.png);
+                height: 50px;
+                width: 50px;
+            }
+        }
+
+        #navArea {
+            /* border: 1px solid rgba(255, 0, 0, 0.411); */
+            align-self: self-end;
+
+            #navBar_normal {
+                /* border: 1px solid red; */
+                display: flex;
+                align-items: flex-end;
+                padding-bottom: 10px;
+
+                ul {
+                    list-style-type: none;
+                    display: flex;
+                    gap: 30px;
+                }
+
+                .navLinks {
+                    color: black;
+                    font-weight: 500;
+
+                    &:hover {
+                        color: green;
+                        text-decoration: wavy;
+                        text-decoration-thickness: 3px;
+                        /* text-underline-offset: -10px; */
+                    }
+                }
+
+                @media (max-width:768px) {
+                    display: none;
+                }
+            }
+
+            #navBar_collapsed {
+                /* border: 1px solid yellowgreen; */
+                padding-bottom: 10px;
+
+                position: relative;
+                z-index: 999;
+
+                details {
+
+                    /* &:last-of-type {
+                        display: none;
+                        } */
+
+                    summary {
+                        text-align: center;
+                        padding: 12px 10px;
+                        width: 23px;
+                        height: 17px;
+                        background-color: #dcdcdc;
+                        border: 2px solid #555555;
+                        border-radius: 4px;
+                        color: #555555;
+                        cursor: pointer;
+                        user-select: none;
+                        outline: none;
+                        transition: transform 200ms ease-in-out 0s;
+
+                        /* Add this property to summary section to transform the "III" to horizontal position */
+                        writing-mode: vertical-lr;
+
+                        &::before,
+                        &::after {
+                            position: absolute;
+                            top: 5px;
+                            left: 0;
+                        }
+
+                        &::before {
+                            content: "";
+                        }
+
+                        &::after {
+                            content: "III";
+                            letter-spacing: -1px;
+                        }
+
+                        &:hover {
+                            transform: scale(1.1);
+                        }
+
+                        /* 2 ways to hide the arrow icon: */
+
+                        /* entfernt Marker in Firefox */
+                        list-style: none;
+
+                        /* entfernt Marker in Chrome, Edge, Safari */
+                        &::-webkit-details-marker {
+                            display: none;
+                        }
+                    }
+
+                    ul {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: flex-start;
+                        list-style-type: none;
+                        gap: 10px;
+                        padding: 10px 5px;
+                    }
+
+                    .navLinks {
+                        color: black;
+                        font-weight: 500;
+
+                        &:hover {
+                            color: green;
+                            text-decoration: underline;
+                            text-decoration-thickness: 3px;
+                            text-underline-offset: 5px;
+                        }
+                    }
+
+                    &[open] summary::before {
+                        content: "X";
+                    }
+
+                    &[open] summary::after {
+                        content: "";
+                    }
+
+                    &[open] {
+                        position: absolute;
+                        /* löst das nav aus dem Flow */
+                        top: 100%;
+                        /* direkt unter summary */
+                        right: 0;
+                        background: #eeeeee;
+                        border: 1px solid #ccc;
+                        border-radius: 10px 0 10px 10px;
+                        width: 150px;
+                        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+                    }
+                }
+
+                @media (min-width:769px) {
+                    display: none;
+                }
+            }
+        }
+    }
+}
+
+main {
+    height: 100%;
+
+    #sec_contact_form {
+        /* border: 1px solid red; */
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        /* align-items: center; */
+        /* margin-top: 100px; */
+
+        .pre_content {
+            background-image: linear-gradient(180deg,
+                    hsl(240deg 4% 44%) 0%,
+                    hsl(240deg 3% 50%) 0%,
+                    hsl(240deg 3% 56%) -1%,
+                    hsl(240deg 3% 61%) -1%,
+                    hsl(240deg 2% 65%) -1%,
+                    hsl(240deg 2% 69%) -1%,
+                    hsl(240deg 2% 73%) -2%,
+                    hsl(240deg 2% 77%) -2%,
+                    hsl(240deg 2% 81%) -1%,
+                    hsl(240deg 2% 84%) -1%,
+                    hsl(240deg 2% 88%) 0%,
+                    hsl(240deg 2% 91%) 2%,
+                    hsl(240deg 2% 94%) 5%,
+                    hsl(240deg 2% 97%) 11%,
+                    hsl(0deg 0% 100%) 28%);
+        }
+
+        .content {
+            /* border: 1px solid red; */
+            display: flex;
+            justify-content: center;
+            /* padding-top: 15dvh; */
+            padding: 100px;
+
+            /* position: absolute; */
+            /* top: 40dvh; */
+            /* left: 50dvw; */
+            /* transform: translate(-50%, -50%); */
+
+            @media (max-width:1280px) {
+                /* padding-top: 15dvh; */
+            }
+
+            @media (max-width:900px) {
+                /* padding-bottom: 10dvh; */
+                padding: 70px;
+            }
+
+            @media (max-width:768px) {
+                /* padding-top: 10dvh; */
+                padding: 30px;
+            }
+
+            form {
+                /* border: 1px solid red; */
+                background: #d2d2d2;
+                border-radius: 10px;
+                /* width: min(500px, 34.72vw); */
+                width: 500px;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                font-size: 16px;
+                font-weight: 200;
+
+                h2 {
+                    padding-bottom: 10px;
+                }
+
+                @media (max-width:1280px) {
+                    /* width: min(500px, 39.06vw); */
+                    width: 500px;
+                }
+
+                @media (max-width:768px) {
+                    width: min(500px, 65.1vw);
+                    /* width: 500px; */
+                }
+
+                @media (max-width:600px) {
+                    font-size: 14px;
+                    padding: 20px;
+                    gap: 20px;
+
+                    h2 {
+                        padding-bottom: 5px;
+                    }
+
+                    /* width: min(500px, 65.1vw); */
+                    /* width: 400px; */
+                }
+
+                label {
+                    display: flex;
+                    flex-direction: column;
+
+                    input {
+                        border: 1px solid white;
+                        border-radius: 7px;
+                        padding: 10px;
+                        font-size: 12px;
+                        width: 100%;
+                        height: 2.5em;
+                    }
+
+                    #input_message {
+                        border: 1px solid white;
+                        border-radius: 7px;
+                        padding: 10px;
+                        font-size: 12px;
+                        width: 100%;
+                        height: 20em;
+
+                        @media (max-width:768px) {
+                            height: 10em;
+                        }
+
+                        @media (max-width:600px) {
+                            /* width: min(500px, 65.1vw); */
+                            height: 8em;
+                        }
+                    }
+                }
+
+                button {
+                    align-self: center;
+                    margin-top: 10px;
+                    background: green;
+                    border: 0;
+                    font-size: 16px;
+                    color: white;
+                    width: 10em;
+                    padding: 0.5em;
+                }
+            }
+        }
+    }
+}
+
+footer {
+    /* justify-self: end; */
+    /* margin-top: auto; */
+    /* height: auto; */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+
+    .pre_content {
+        background: black;
+    }
+
+    .content {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        padding-top: 50px;
+        padding-bottom: 30px;
+
+        #footerUp {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            #kochwelt_logo_img {
+                background-image: url(../../images/logo.png);
+                background-repeat: no-repeat;
+                background-size: cover;
+                filter: invert(1);
+                height: 70px;
+                width: 220px;
+
+                @media (max-width:550px) {
+                    background-image: url(../../images/logo_small.png);
+                    height: 50px;
+                    width: 50px;
+                }
+            }
+
+            #socialMedia_area {
+                display: flex;
+                gap: 16px;
+
+                @media (max-width:900px) {
+                    flex-direction: column;
+                }
+
+                @media (max-width:550px) {
+                    flex-direction: row;
+                }
+
+                .vertical_seperator {
+                    border-left: 1px solid rgb(76, 70, 70);
+                    height: 3em;
+
+                    @media (max-width:550px) {
+                        display: none;
+                    }
+                }
+
+                .socialMedia_boxes {
+                    height: 3em;
+                    width: 10.5em;
+                    display: flex;
+                    justify-content: flex-start;
+                    align-items: center;
+                    gap: 8px;
+                    border-radius: 5px;
+                    padding-left: 8px;
+
+                    @media (max-width:550px) {
+                        width: 2.5em;
+                    }
+
+                    .socialMedia_imgs {
+                        width: 25px;
+                    }
+
+                    .socialMedia_text_part {
+                        display: flex;
+                        flex-direction: column;
+                        color: white;
+                        font-size: 10px;
+
+                        strong {
+                            font-size: 18px;
+                        }
+
+                        @media (max-width:1280px) {
+                            font-size: 8px;
+
+                            strong {
+                                font-size: 15px;
+                            }
+                        }
+
+                        @media (max-width:768px) {
+                            font-size: 6px;
+
+                            strong {
+                                font-size: 12px;
+                            }
+                        }
+
+                        @media (max-width:550px) {
+                            display: none;
+                        }
+                    }
+                }
+
+                #socialMedia_fb_box {
+                    background: #4040e3;
+
+                    #socialMedia_fb_img {
+                        filter: brightness(100);
+                        /* filter: invert(1); */
+                    }
+                }
+
+                #socialMedia_insta_box {
+                    background: linear-gradient(90deg, #4040e3 1%, red, orange);
+                }
+
+                #socialMedia_twitter_box {
+                    background: #5EA9DD;
+                }
+            }
+        }
+
+        #footerBottom {
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+            color: white;
+
+            /* .pre_content */
+            a {
+                color: white;
+
+                &:hover {
+                    color: orange;
+                }
+            }
+        }
+    }
+}

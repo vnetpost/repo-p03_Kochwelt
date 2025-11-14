@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    position: relative;
+}
+
+body {
+    font-family: raleway;
+    font-weight: 400;
+}
+
+#sec_day_recipe {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 90px 0;
+
+    img {
+        width: 400px;
+        border-radius: 9px;
+    }
+
+    #day_recipe_info_box {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 90px;
+
+        #day_recipe_infos {
+            h2 {
+                padding-bottom: 20px;
+            }
+
+            p {}
+        }
+
+        a {
+            background: green;
+            color: white;
+            font-size: 16px;
+            font-weight: 400;
+            padding: 10px 50px;
+        }
+    }
+}

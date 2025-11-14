@@ -1,0 +1,371 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    position: relative;
+}
+
+body {
+    font-family: raleway;
+    font-weight: 400;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+.pre_content {
+    /* border: 1px solid red; */
+    width: 100%;
+    max-width: 1440px;
+    padding: 0 160px;
+
+    @media (max-width:1280px) {
+        width: 100%;
+        max-width: 1280px;
+        padding: 0 64px;
+    }
+
+    @media (max-width:768px) {
+        width: 100%;
+        max-width: 768px;
+        padding: 0 32px;
+    }
+
+    @media (max-width:320px) {
+        width: 100%;
+        max-width: 320px;
+        padding: 0 16px;
+    }
+}
+
+#header {
+    display: flex;
+    justify-content: center;
+
+    .pre_content {
+        margin-top: 10px;
+        border-top: 1px solid black;
+        box-shadow: 0 7px 7px -5px #d2d2d2;
+    }
+
+    .content {
+        height: 112px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        /* #logo {
+            height: 70px;
+
+            &:hover {
+                opacity: 0.7;
+            }
+        } */
+
+        #kochwelt_logo_img_header {
+            background-image: url(../../images/logo.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            /* filter: invert(1); */
+            height: 70px;
+            width: 220px;
+
+            @media (max-width:767px) {
+                background-image: url(../../images/logo_small.png);
+                height: 50px;
+                width: 50px;
+            }
+        }
+
+        #navBar {
+            align-self: self-end;
+            display: flex;
+            align-items: flex-end;
+            padding-bottom: 10px;
+
+            ul {
+                list-style-type: none;
+                display: flex;
+                gap: 30px;
+
+            }
+
+            .navLinks {
+                color: black;
+                font-weight: 500;
+
+                &:hover {
+                    color: green;
+                    text-decoration: underline;
+                    text-decoration-thickness: 3px;
+                    text-underline-offset: 11px;
+                }
+            }
+
+            @media (max-width:767px) {
+                display: none;
+            }
+        }
+    }
+}
+
+main {
+    #sec_contact_form {
+        /* border: 1px solid red; */
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        /* align-items: center; */
+        /* margin-top: 100px; */
+
+        .pre_content {
+            background-image: linear-gradient(180deg,
+                    hsl(240deg 4% 44%) 0%,
+                    hsl(240deg 3% 50%) 0%,
+                    hsl(240deg 3% 56%) -1%,
+                    hsl(240deg 3% 61%) -1%,
+                    hsl(240deg 2% 65%) -1%,
+                    hsl(240deg 2% 69%) -1%,
+                    hsl(240deg 2% 73%) -2%,
+                    hsl(240deg 2% 77%) -2%,
+                    hsl(240deg 2% 81%) -1%,
+                    hsl(240deg 2% 84%) -1%,
+                    hsl(240deg 2% 88%) 0%,
+                    hsl(240deg 2% 91%) 2%,
+                    hsl(240deg 2% 94%) 5%,
+                    hsl(240deg 2% 97%) 11%,
+                    hsl(0deg 0% 100%) 28%);
+        }
+
+        .content {
+            border: 1px solid red;
+            display: flex;
+            justify-content: center;
+            padding-top: 20dvh;
+            position: absolute;
+
+            @media (max-width:1280px) {
+                /* padding-top: 15dvh; */
+            }
+
+            @media (max-width:768px) {
+                /* padding-top: 10dvh; */
+            }
+
+
+            form {
+                /* border: 1px solid red; */
+                background: #d2d2d2;
+                border-radius: 10px;
+                /* width: min(500px, 34.72vw); */
+                width: 500px;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                font-size: 16px;
+                font-weight: 200;
+
+                @media (max-width:1280px) {
+                    width: min(500px, 39.06vw);
+                    width: 500px;
+                }
+
+                @media (max-width:768px) {
+                    /* width: min(500px, 65.1vw); */
+                    width: 500px;
+                }
+
+                h2 {
+                    padding-bottom: 10px;
+                }
+
+                label {
+                    display: flex;
+                    flex-direction: column;
+
+                    input {
+                        border: 1px solid white;
+                        border-radius: 7px;
+                        padding: 10px;
+                        font-size: 12px;
+                        width: 100%;
+                        height: 2.5em;
+                    }
+
+                    #input_message {
+                        border: 1px solid white;
+                        border-radius: 7px;
+                        padding: 10px;
+                        font-size: 12px;
+                        width: 100%;
+                        height: 20em;
+                    }
+                }
+
+                button {
+                    align-self: center;
+                    margin-top: 10px;
+                    background: green;
+                    border: 0;
+                    font-size: 16px;
+                    color: white;
+                    width: 10em;
+                    padding: 0.5em;
+                }
+            }
+        }
+    }
+}
+
+footer {
+    /* justify-self: flex-end; */
+    margin-top: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+
+    .pre_content {
+        background: black;
+    }
+
+    .content {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        padding-top: 50px;
+        padding-bottom: 30px;
+
+        #footerUp {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            #kochwelt_logo_img {
+                background-image: url(../../images/logo.png);
+                background-repeat: no-repeat;
+                background-size: cover;
+                filter: invert(1);
+                height: 70px;
+                width: 220px;
+
+                @media (max-width:550px) {
+                    background-image: url(../../images/logo_small.png);
+                    height: 50px;
+                    width: 50px;
+                }
+            }
+
+            #socialMedia_area {
+                display: flex;
+                gap: 16px;
+
+                @media (max-width:900px) {
+                    flex-direction: column;
+                }
+
+                @media (max-width:550px) {
+                    flex-direction: row;
+                }
+
+                .vertical_seperator {
+                    border-left: 1px solid rgb(76, 70, 70);
+                    height: 3em;
+
+                    @media (max-width:550px) {
+                        display: none;
+                    }
+                }
+
+                .socialMedia_boxes {
+                    height: 3em;
+                    width: 10.5em;
+                    display: flex;
+                    justify-content: flex-start;
+                    align-items: center;
+                    gap: 8px;
+                    border-radius: 5px;
+                    padding-left: 8px;
+
+                    @media (max-width:550px) {
+                        width: 2.5em;
+                    }
+
+                    .socialMedia_imgs {
+                        width: 25px;
+                    }
+
+                    .socialMedia_text_part {
+                        display: flex;
+                        flex-direction: column;
+                        color: white;
+                        font-size: 10px;
+
+                        strong {
+                            font-size: 18px;
+                        }
+
+                        @media (max-width:1280px) {
+                            font-size: 8px;
+
+                            strong {
+                                font-size: 15px;
+                            }
+                        }
+
+                        @media (max-width:768px) {
+                            font-size: 6px;
+
+                            strong {
+                                font-size: 12px;
+                            }
+                        }
+
+                        @media (max-width:550px) {
+                            display: none;
+                        }
+                    }
+                }
+
+                #socialMedia_fb_box {
+                    background: #4040e3;
+
+                    #socialMedia_fb_img {
+                        filter: brightness(100);
+                        /* filter: invert(1); */
+                    }
+                }
+
+                #socialMedia_insta_box {
+                    background: linear-gradient(90deg, #4040e3 1%, red, orange);
+                }
+
+                #socialMedia_twitter_box {
+                    background: #5EA9DD;
+                }
+            }
+        }
+
+        #footerBottom {
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+            color: white;
+
+            /* .pre_content */
+            a {
+                color: white;
+
+                &:hover {
+                    color: orange;
+                }
+            }
+        }
+    }
+}

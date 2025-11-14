@@ -1,0 +1,549 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    position: relative;
+}
+
+body {
+    font-family: raleway;
+    font-weight: 400;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    /* flex: 1; */
+}
+
+.pre_content {
+    /* border: 1px solid red; */
+    width: 100%;
+    max-width: 1440px;
+    padding: 0 160px;
+
+    @media (max-width:1280px) {
+        width: 100%;
+        max-width: 1280px;
+        padding: 0 64px;
+    }
+
+    @media (max-width:768px) {
+        width: 100%;
+        max-width: 768px;
+        padding: 0 32px;
+    }
+
+    @media (max-width:320px) {
+        width: 100%;
+        max-width: 320px;
+        padding: 0 16px;
+    }
+}
+
+#header {
+    display: flex;
+    justify-content: center;
+
+    .pre_content {
+        margin-top: 10px;
+        /* border-top: 1px solid black; */
+        box-shadow: 0 7px 7px -5px #d2d2d2;
+    }
+
+    .content {
+        height: 112px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        /* #logo {
+            height: 70px;
+
+            &:hover {
+                opacity: 0.7;
+            }
+        } */
+
+        #kochwelt_logo_img_header {
+            background-image: url(./assets/images/logo.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            /* filter: invert(1); */
+            height: 70px;
+            width: 220px;
+
+            @media (max-width:767px) {
+                background-image: url(./assets/images/logo_small.png);
+                height: 50px;
+                width: 50px;
+            }
+        }
+
+        #navBar {
+            align-self: self-end;
+            display: flex;
+            align-items: flex-end;
+            padding-bottom: 10px;
+
+            ul {
+                list-style-type: none;
+                display: flex;
+                gap: 30px;
+
+            }
+
+            .navLinks {
+                color: black;
+                font-weight: 500;
+
+                &:hover {
+                    color: green;
+                    text-decoration: underline;
+                    text-decoration-thickness: 3px;
+                    text-underline-offset: 11px;
+                }
+            }
+
+            @media (max-width:767px) {
+                display: none;
+            }
+        }
+    }
+}
+
+main {
+
+    /* border: 1px solid red; */
+    #sec_day_recipe {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        padding: 70px 0;
+
+        @media (max-width:1280px) {
+            padding: 40px 0;
+        }
+
+        @media (max-width:768px) {
+            padding: 20px 0;
+        }
+
+        /* .pre_content {} */
+        .content {
+            /* border: 1px solid red; */
+            width: 100%;
+            display: flex;
+            gap: 50px;
+
+            @media (max-width:1280px) {
+                gap: 30px;
+            }
+
+            @media (max-width:820px) {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            @media (max-width:768px) {
+                gap: 20px;
+            }
+
+            img {
+                width: 400px;
+                height: fit-content;
+                border-radius: 10px;
+
+                @media (max-width:1280px) {
+
+                    width: 350px;
+                }
+
+                @media (max-width:768px) {
+                    width: 300px;
+                }
+
+                @media (max-width:360px) {
+                    width: 250px;
+                }
+            }
+
+            #day_recipe_info_box {
+                /* border: 1px solid red; */
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                justify-content: space-between;
+                padding-bottom: 20px;
+
+                @media (max-width:1280px) {
+                    /* gap: 80px; */
+                }
+
+                @media (max-width:820px) {
+                    align-items: center;
+                    text-align: center;
+                    gap: 30px;
+                }
+
+                @media (max-width:768px) {
+                    /* gap: 30px; */
+                }
+
+                #day_recipe_infos {
+                    justify-self: flex-start;
+
+                    h2 {
+                        /* border: 1px solid red; */
+                        font-size: 32px;
+                        padding-bottom: 20px;
+                    }
+
+                    p {}
+
+                    @media (max-width:1280px) {
+                        h2 {
+                            font-size: 26px;
+                            padding-bottom: 16px;
+                        }
+
+                        p {}
+                    }
+
+                    @media (max-width:768px) {
+                        h2 {
+                            padding-bottom: 12px;
+                        }
+
+                        p {}
+                    }
+                }
+
+                a {
+                    background: green;
+                    color: white;
+                    font-size: 16px;
+                    font-weight: 400;
+                    padding: 10px 50px;
+                }
+            }
+        }
+    }
+
+    #sec_recipes {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+        .pre_content {
+            background: #d2d2d2;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            padding-top: 50px;
+            padding-bottom: 100px;
+
+            @media (max-width:700px) {
+                padding-top: 30px;
+                padding-bottom: 50px;
+                /* flex-direction: column; */
+                gap: 40px;
+            }
+
+            #recipes_title {}
+
+            #recipes_boxes {
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+
+                @media (max-width:700px) {
+                    flex-direction: column;
+                    gap: 30px;
+                }
+
+
+                .recipes_box {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    gap: 10px;
+                    color: black;
+                    font-weight: 500;
+
+                    img {
+                        width: 240px;
+                        height: 240px;
+                        object-fit: cover;
+                        border-radius: 10px;
+
+                        @media (max-width:900px) {
+                            width: 200px;
+                            height: 200px;
+                        }
+                    }
+
+                    &:hover {
+                        color: green;
+                        filter: drop-shadow(0px 0px 10px green);
+                    }
+                }
+            }
+        }
+    }
+
+    #sec_tipp {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+        /* .pre_content {} */
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            padding-top: 50px;
+            padding-bottom: 100px;
+
+            @media (max-width:1280px) {
+                gap: 40px;
+                padding-top: 30px;
+                padding-bottom: 80px;
+
+            }
+
+            @media (max-width:768px) {
+                gap: 30px;
+                padding-top: 50px;
+                padding-bottom: 50px;
+
+            }
+
+            #tipp_title {
+                font-size: 36px;
+
+                @media (max-width:1280px) {
+                    font-size: 32px;
+                }
+
+                @media (max-width:768px) {
+                    font-size: 26px;
+                    text-align: center;
+                }
+
+            }
+
+            #tipp_infos {
+                display: flex;
+                gap: 50px;
+                text-align: left;
+
+                @media (max-width:1280px) {
+                    gap: 40px;
+                }
+
+                @media (max-width:450px) {
+                    flex-direction: column-reverse;
+                    align-items: center;
+                    gap: 20px;
+                    padding-top: 20px;
+                    /* padding-bottom: 50px; */
+                    text-align: center;
+                }
+
+                @media (max-width:768px) {
+                    gap: 30px;
+                }
+
+
+                p {
+                    padding-top: 20px;
+                }
+
+                img {
+                    width: 250px;
+                    height: 250px;
+                    object-fit: cover;
+                    border-radius: 10px;
+
+                    @media (max-width:1280px) {
+                        width: 200px;
+                        height: 200px;
+                    }
+
+                    @media (max-width:768px) {
+                        width: 150px;
+                        height: 150px;
+                    }
+
+                }
+            }
+        }
+    }
+}
+
+footer {
+    /* justify-self: flex-end; */
+    margin-top: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+
+    .pre_content {
+        background: black;
+    }
+
+    .content {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        padding-top: 50px;
+        padding-bottom: 30px;
+
+        @media (max-width:1280px) {
+            gap: 30px;
+            padding-top: 40px;
+            padding-bottom: 20px;
+        }
+
+        @media (max-width:768px) {
+            gap: 20px;
+            padding-top: 30px;
+            padding-bottom: 20px;
+        }
+
+        #footerUp {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            #kochwelt_logo_img {
+                background-image: url(./assets/images/logo.png);
+                background-repeat: no-repeat;
+                background-size: cover;
+                filter: invert(1);
+                height: 70px;
+                width: 220px;
+
+                @media (max-width:550px) {
+                    background-image: url(./assets/images/logo_small.png);
+                    height: 50px;
+                    width: 50px;
+                }
+            }
+
+            #socialMedia_area {
+                display: flex;
+                gap: 16px;
+
+                @media (max-width:900px) {
+                    flex-direction: column;
+                }
+
+                @media (max-width:550px) {
+                    flex-direction: row;
+                }
+
+                .vertical_seperator {
+                    border-left: 1px solid rgb(76, 70, 70);
+                    height: 3em;
+
+                    @media (max-width:550px) {
+                        display: none;
+                    }
+                }
+
+                .socialMedia_boxes {
+                    height: 3em;
+                    width: 10.5em;
+                    display: flex;
+                    justify-content: flex-start;
+                    align-items: center;
+                    gap: 8px;
+                    border-radius: 5px;
+                    padding-left: 8px;
+
+                    @media (max-width:550px) {
+                        width: 2.5em;
+                    }
+
+                    .socialMedia_imgs {
+                        width: 25px;
+                    }
+
+                    .socialMedia_text_part {
+                        display: flex;
+                        flex-direction: column;
+                        color: white;
+                        font-size: 10px;
+
+                        strong {
+                            font-size: 18px;
+                        }
+
+                        @media (max-width:1280px) {
+                            font-size: 8px;
+
+                            strong {
+                                font-size: 15px;
+                            }
+                        }
+
+                        @media (max-width:768px) {
+                            font-size: 6px;
+
+                            strong {
+                                font-size: 12px;
+                            }
+                        }
+
+                        @media (max-width:550px) {
+                            display: none;
+                        }
+                    }
+                }
+
+                #socialMedia_fb_box {
+                    background: #4040e3;
+
+                    #socialMedia_fb_img {
+                        filter: brightness(100);
+                        /* filter: invert(1); */
+                    }
+                }
+
+                #socialMedia_insta_box {
+                    background: linear-gradient(90deg, #4040e3 1%, red, orange);
+                }
+
+                #socialMedia_twitter_box {
+                    background: #5EA9DD;
+                }
+            }
+        }
+
+        #footerBottom {
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+            color: white;
+
+            /* .pre_content */
+            a {
+                color: white;
+
+                &:hover {
+                    color: orange;
+                }
+            }
+        }
+    }
+}
